@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Cars | DRIVEORA</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#080b10;color:#fff;font-family:Arial,sans-serif}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292f39}
+.logo{font-size:25px;font-weight:900;letter-spacing:3px}
+.logo span{color:#d5ad65}
+header a{color:#d5ad65;text-decoration:none}
+.hero{text-align:center;padding:65px 15px}
+.tag{color:#d5ad65;letter-spacing:3px;font-size:12px}
+h1{font-size:42px;margin:18px 0}
+.hero p{color:#aaa;line-height:1.7}
+.filters{margin:0 auto 35px;max-width:1000px;padding:0 18px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+select,input{padding:15px;background:#151a22;color:white;border:1px solid #343b47;width:100%;border-radius:3px}
+.container{padding:30px 7% 75px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#151a22;border:1px solid #303743;overflow:hidden}
+.card img{width:100%;height:190px;object-fit:cover}
+.info{padding:20px}
+.info h2{font-size:21px;margin-bottom:10px}
+.info p{color:#aaa;font-size:14px;margin:9px 0}
+.price{color:#d5ad65;font-size:18px;font-weight:bold;margin:17px 0}
+button{background:#d5ad65;color:#111;border:0;padding:13px;width:100%;font-weight:bold;cursor:pointer}
+.details{display:none;border-top:1px solid #343b47;padding-top:14px;margin-top:14px}
+footer{text-align:center;padding:30px;border-top:1px solid #303743;color:#888}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.filters{grid-template-columns:1fr}h1{font-size:32px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">DRIVE<span>ORA</span></div>
+<a href="index.html">← Back to Home</a>
+</header>
+
+<section class="hero">
+<div class="tag">DISCOVER THE LATEST MODELS</div>
+<h1>Explore <span style="color:#d5ad65">New Cars.</span></h1>
+<p>Discover new cars, explore variants and check estimated on-road prices.</p>
+</section>
+
+<div class="filters">
+<input id="search" placeholder="Search car model..." oninput="filterCars()">
+<select id="brand" onchange="filterCars()">
+<option value="">All Brands</option>
+<option>Maruti Suzuki</option>
+<option>Hyundai</option>
+<option>Tata</option>
+<option>Mahindra</option>
+<option>Kia</option>
+<option>Toyota</option>
+</select>
+<select id="city" onchange="filterCars()">
+<option>Hyderabad</option>
+<option>Medak</option>
+<option>Sangareddy</option>
+</select>
+</div>
+
+<main class="container">
+<div class="grid" id="cars">
+
+<div class="card" data-brand="Maruti Suzuki" data-name="Brezza">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80">
+<div class="info">
+<h2>Maruti Suzuki Brezza</h2>
+<p>Petrol | Manual / Automatic</p>
+<p>Multiple variants available</p>
+<div class="price">Ex-showroom: Check latest price</div>
+<button onclick="showDetails(this)">VIEW PRICE DETAILS</button>
+<div class="details">
+<p>RTO charges: City-wise</p>
+<p>Insurance: Variant-wise</p>
+<p>Other charges: If applicable</p>
+<p><b>On-road price: Get dealer quotation</b></p>
+</div>
+</div>
+</div>
+
+<div class="card" data-brand="Hyundai" data-name="Creta">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80">
+<div class="info">
+<h2>Hyundai Creta</h2>
+<p>Petrol / Diesel | Manual / Automatic</p>
+<p>Multiple variants available</p>
+<div class="price">Ex-showroom: Check latest price</div>
+<button onclick="showDetails(this)">VIEW PRICE DETAILS</button>
+<div class="details">
+<p>RTO charges: City-wise</p>
+<p>Insurance: Variant-wise</p>
+<p>Other charges: If applicable</p>
+<p><b>On-road price: Get dealer quotation</b></p>
+</div>
+</div>
+</div>
+
+<div class="card" data-brand="Tata" data-name="Nexon">
+<img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80">
+<div class="info">
+<h2>Tata Nexon</h2>
+<p>Petrol / Diesel | Manual / Automatic</p>
+<p>Multiple variants available</p>
+<div class="price">Ex-showroom: Check latest price</div>
+<button onclick="showDetails(this)">VIEW PRICE DETAILS</button>
+<div class="details">
+<p>RTO charges: City-wise</p>
+<p>Insurance: Variant-wise</p>
+<p>Other charges: If applicable</p>
+<p><b>On-road price: Get dealer quotation</b></p>
+</div>
+</div>
+</div>
+
+<div class="card" data-brand="Mahindra" data-name="Scorpio N">
+<img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80">
+<div class="info">
+<h2>Mahindra Scorpio N</h2>
+<p>Petrol / Diesel | Manual / Automatic</p>
+<p>Multiple variants available</p>
+<div class="price">Ex-showroom: Check latest price</div>
+<button onclick="showDetails(this)">VIEW PRICE DETAILS</button>
+<div class="details">
+<p>RTO charges: City-wise</p>
+<p>Insurance: Variant-wise</p>
+<p>Other charges: If applicable</p>
+<p><b>On-road price: Get dealer quotation</b></p>
+</div>
+</div>
+</div>
+
+<div class="card" data-brand="Kia" data-name="Seltos">
+<img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80">
+<div class="info">
+<h2>Kia Seltos</h2>
+<p>Petrol / Diesel | Manual / Automatic</p>
+<p>Multiple variants available</p>
+<div class="price">Ex-showroom: Check latest price</div>
+<button onclick="showDetails(this)">VIEW PRICE DETAILS</button>
+<div class="details">
+<p>RTO charges: City-wise</p>
+<p>Insurance: Variant-wise</p>
+<p>Other charges: If applicable</p>
+<p><b>On-road price: Get dealer quotation</b></p>
+</div>
+</div>
+</div>
+
+<div class="card" data-brand="Toyota" data-name="Hyryder">
+<img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80">
+<div class="info">
+<h2>Toyota Urban Cruiser Hyryder</h2>
+<p>Petrol / Hybrid | Manual / Automatic</p>
+<p>Multiple variants available</p>
+<div class="price">Ex-showroom: Check latest price</div>
+<button onclick="showDetails(this)">VIEW PRICE DETAILS</button>
+<div class="details">
+<p>RTO charges: City-wise</p>
+<p>Insurance: Variant-wise</p>
+<p>Other charges: If applicable</p>
+<p><b>On-road price: Get dealer quotation</b></p>
+</div>
+</div>
+</div>
+
+</div>
+<p id="empty" style="display:none;text-align:center;padding:30px;color:#aaa">No matching cars found.</p>
+</main>
+
+<footer>© 2026 DRIVEORA — Find Your Drive.</footer>
+
+<script>
+function showDetails(button){
+const details=button.nextElementSibling;
+details.style.display=details.style.display==="block"?"none":"block";
+button.textContent=details.style.display==="block"?"HIDE DETAILS":"VIEW PRICE DETAILS";
+}
+function filterCars(){
+const brand=document.getElementById("brand").value.toLowerCase();
+const search=document.getElementById("search").value.toLowerCase();
+let count=0;
+document.querySelectorAll(".card").forEach(card=>{
+const matchBrand=!brand||card.dataset.brand.toLowerCase()===brand;
+const matchName=card.dataset.name.toLowerCase().includes(search)||card.dataset.brand.toLowerCase().includes(search);
+card.style.display=matchBrand&&matchName?"block":"none";
+if(matchBrand&&matchName)count++;
+});
+document.getElementById("empty").style.display=count?"none":"block";
+}
+</script>
+</body>
+</html>
