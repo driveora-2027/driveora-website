@@ -4,193 +4,293 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>New Cars | DRIVEORA</title>
+<title>New Cars in India | DRIVEORA</title>
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#080b10;color:#fff;font-family:Arial,sans-serif}
-header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292f39}
-.logo{font-size:25px;font-weight:900;letter-spacing:3px}
-.logo span{color:#d5ad65}
-header a{color:#d5ad65;text-decoration:none}
-.hero{text-align:center;padding:65px 15px}
-.tag{color:#d5ad65;letter-spacing:3px;font-size:12px}
-h1{font-size:42px;margin:18px 0}
-.hero p{color:#aaa;line-height:1.7}
-.filters{margin:0 auto 35px;max-width:1000px;padding:0 18px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-select,input{padding:15px;background:#151a22;color:white;border:1px solid #343b47;width:100%;border-radius:3px}
-.container{padding:30px 7% 75px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:#151a22;border:1px solid #303743;overflow:hidden}
-.card img{width:100%;height:190px;object-fit:cover}
-.info{padding:20px}
-.info h2{font-size:21px;margin-bottom:10px}
-.info p{color:#aaa;font-size:14px;margin:9px 0}
-.price{color:#d5ad65;font-size:18px;font-weight:bold;margin:17px 0}
-button{background:#d5ad65;color:#111;border:0;padding:13px;width:100%;font-weight:bold;cursor:pointer}
-.details{display:none;border-top:1px solid #343b47;padding-top:14px;margin-top:14px}
-footer{text-align:center;padding:30px;border-top:1px solid #303743;color:#888}
-@media(max-width:700px){.grid{grid-template-columns:1fr}.filters{grid-template-columns:1fr}h1{font-size:32px}}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f5f6f8;color:#172033}
+header{background:#101d35;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:27px;font-weight:900;letter-spacing:2px;color:#d6b66c}
+nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
+.hero{background:linear-gradient(120deg,#101d35,#263c60);color:white;padding:45px 6%}
+.hero h1{font-size:34px;margin-bottom:12px}
+.hero p{color:#d4d9e3}
+.search{margin-top:24px;display:flex;gap:10px;max-width:750px}
+.search input{flex:1;min-width:0;padding:15px;border:0;border-radius:7px;font-size:15px}
+.search button{background:#d6b66c;border:0;padding:14px 25px;border-radius:7px;font-weight:bold}
+.container{padding:30px 5%;max-width:1450px;margin:auto}
+.heading{font-size:25px;margin-bottom:8px}
+.sub{color:#737d8d;margin-bottom:22px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.filters select{padding:12px;border:1px solid #ddd;border-radius:6px;background:white;min-width:145px}
+.count{margin:15px 0;color:#667085}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.car{background:white;border-radius:12px;overflow:hidden;border:1px solid #e8eaf0;transition:.2s}
+.car:hover{transform:translateY(-4px);box-shadow:0 8px 25px #18243a18}
+.photo{height:190px;background:#edf0f4;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:contain}
+.photo span{color:#778195;font-size:13px}
+.info{padding:17px}
+.info h3{font-size:19px;margin-bottom:9px}
+.brand{font-size:12px;color:#7a8494;margin-bottom:9px}
+.price{font-size:17px;font-weight:bold;color:#172b4d}
+.label{display:inline-block;background:#f2f4f7;padding:6px 9px;border-radius:5px;font-size:12px;margin-top:12px;color:#46546a}
+.details{display:flex;justify-content:space-between;align-items:center;margin-top:15px}
+.details a{color:#9b762c;text-decoration:none;font-weight:bold;font-size:13px}
+.empty{text-align:center;padding:50px;display:none;color:#667085}
+footer{background:#101d35;color:#d6dce7;padding:30px 5%;margin-top:40px;text-align:center}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:550px){
+.grid{grid-template-columns:1fr}
+.hero h1{font-size:27px}
+nav{width:100%}
+nav a{margin:0 7px 0 0;font-size:12px}
+.search{flex-direction:column}
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">DRIVE<span>ORA</span></div>
-<a href="index.html">← Back to Home</a>
+<div class="logo">DRIVEORA</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="new-cars.html">New Cars</a>
+<a href="#">Used Cars</a>
+<a href="#">Compare</a>
+<a href="#">Contact</a>
+</nav>
 </header>
 
 <section class="hero">
-<div class="tag">DISCOVER THE LATEST MODELS</div>
-<h1>Explore <span style="color:#d5ad65">New Cars.</span></h1>
-<p>Discover new cars, explore variants and check estimated on-road prices.</p>
+<h1>Explore New Cars in India</h1>
+<p>Find your perfect car. Explore brands, prices and models.</p>
+<div class="search">
+<input id="search" type="text" placeholder="Search car name or brand...">
+<button onclick="filterCars()">SEARCH</button>
+</div>
 </section>
 
+<main class="container">
+<h2 class="heading">All New Cars</h2>
+<p class="sub">Explore cars from leading automobile brands in India.</p>
+
 <div class="filters">
-<input id="search" placeholder="Search car model..." oninput="filterCars()">
 <select id="brand" onchange="filterCars()">
 <option value="">All Brands</option>
-<option>Maruti Suzuki</option>
-<option>Hyundai</option>
-<option>Tata</option>
-<option>Mahindra</option>
-<option>Kia</option>
-<option>Toyota</option>
 </select>
-<select id="city" onchange="filterCars()">
-<option>Hyderabad</option>
-<option>Medak</option>
-<option>Sangareddy</option>
+
+<select id="type" onchange="filterCars()">
+<option value="">All Body Types</option>
+<option>SUV</option>
+<option>Hatchback</option>
+<option>Sedan</option>
+<option>MUV</option>
+<option>Luxury</option>
+</select>
+
+<select id="fuel" onchange="filterCars()">
+<option value="">All Fuel Types</option>
+<option>Petrol</option>
+<option>Diesel</option>
+<option>CNG</option>
+<option>Electric</option>
+<option>Hybrid</option>
 </select>
 </div>
 
-<main class="container">
-<div class="grid" id="cars">
-
-<div class="card" data-brand="Maruti Suzuki" data-name="Brezza">
-<img src="https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:dd8b7487-6320-4cb2-a44c-84b7263c7177/as/Brezza-Turbo-Boosterjet.jpeg?height=548&width=973" alt="Maruti Suzuki Brezza">
-<div class="info">
-<h2>Maruti Suzuki Brezza</h2>
-<p>Petrol | Manual / Automatic</p>
-<p>Multiple variants available</p>
-<div class="price">Ex-showroom: Check latest price</div>
-<button onclick="showDetails(this)">VIEW PRICE DETAILS</button>
-<div class="details">
-<p>RTO charges: City-wise</p>
-<p>Insurance: Variant-wise</p>
-<p>Other charges: If applicable</p>
-<p><b>On-road price: Get dealer quotation</b></p>
-</div>
-</div>
-</div>
-
-<div class="card" data-brand="Hyundai" data-name="Creta">
-<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80">
-<div class="info">
-<h2>Hyundai Creta</h2>
-<p>Petrol / Diesel | Manual / Automatic</p>
-<p>Multiple variants available</p>
-<div class="price">Ex-showroom: Check latest price</div>
-<button onclick="showDetails(this)">VIEW PRICE DETAILS</button>
-<div class="details">
-<p>RTO charges: City-wise</p>
-<p>Insurance: Variant-wise</p>
-<p>Other charges: If applicable</p>
-<p><b>On-road price: Get dealer quotation</b></p>
-</div>
-</div>
-</div>
-
-<div class="card" data-brand="Tata" data-name="Nexon">
-<img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80">
-<div class="info">
-<h2>Tata Nexon</h2>
-<p>Petrol / Diesel | Manual / Automatic</p>
-<p>Multiple variants available</p>
-<div class="price">Ex-showroom: Check latest price</div>
-<button onclick="showDetails(this)">VIEW PRICE DETAILS</button>
-<div class="details">
-<p>RTO charges: City-wise</p>
-<p>Insurance: Variant-wise</p>
-<p>Other charges: If applicable</p>
-<p><b>On-road price: Get dealer quotation</b></p>
-</div>
-</div>
-</div>
-
-<div class="card" data-brand="Mahindra" data-name="Scorpio N">
-<img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80">
-<div class="info">
-<h2>Mahindra Scorpio N</h2>
-<p>Petrol / Diesel | Manual / Automatic</p>
-<p>Multiple variants available</p>
-<div class="price">Ex-showroom: Check latest price</div>
-<button onclick="showDetails(this)">VIEW PRICE DETAILS</button>
-<div class="details">
-<p>RTO charges: City-wise</p>
-<p>Insurance: Variant-wise</p>
-<p>Other charges: If applicable</p>
-<p><b>On-road price: Get dealer quotation</b></p>
-</div>
-</div>
-</div>
-
-<div class="card" data-brand="Kia" data-name="Seltos">
-<img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80">
-<div class="info">
-<h2>Kia Seltos</h2>
-<p>Petrol / Diesel | Manual / Automatic</p>
-<p>Multiple variants available</p>
-<div class="price">Ex-showroom: Check latest price</div>
-<button onclick="showDetails(this)">VIEW PRICE DETAILS</button>
-<div class="details">
-<p>RTO charges: City-wise</p>
-<p>Insurance: Variant-wise</p>
-<p>Other charges: If applicable</p>
-<p><b>On-road price: Get dealer quotation</b></p>
-</div>
-</div>
-</div>
-
-<div class="card" data-brand="Toyota" data-name="Hyryder">
-<img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80">
-<div class="info">
-<h2>Toyota Urban Cruiser Hyryder</h2>
-<p>Petrol / Hybrid | Manual / Automatic</p>
-<p>Multiple variants available</p>
-<div class="price">Ex-showroom: Check latest price</div>
-<button onclick="showDetails(this)">VIEW PRICE DETAILS</button>
-<div class="details">
-<p>RTO charges: City-wise</p>
-<p>Insurance: Variant-wise</p>
-<p>Other charges: If applicable</p>
-<p><b>On-road price: Get dealer quotation</b></p>
-</div>
-</div>
-</div>
-
-</div>
-<p id="empty" style="display:none;text-align:center;padding:30px;color:#aaa">No matching cars found.</p>
+<div class="count" id="count"></div>
+<div class="grid" id="carGrid"></div>
+<div class="empty" id="empty">No cars found. Try another search.</div>
 </main>
 
-<footer>© 2026 DRIVEORA — Find Your Drive.</footer>
+<footer>
+<h2>DRIVEORA</h2>
+<p>Find Your Perfect Drive</p>
+<p>© 2026 DRIVEORA. All Rights Reserved.</p>
+</footer>
 
 <script>
-function showDetails(button){
-const details=button.nextElementSibling;
-details.style.display=details.style.display==="block"?"none":"block";
-button.textContent=details.style.display==="block"?"HIDE DETAILS":"VIEW PRICE DETAILS";
-}
-function filterCars(){
-const brand=document.getElementById("brand").value.toLowerCase();
-const search=document.getElementById("search").value.toLowerCase();
-let count=0;
-document.querySelectorAll(".card").forEach(card=>{
-const matchBrand=!brand||card.dataset.brand.toLowerCase()===brand;
-const matchName=card.dataset.name.toLowerCase().includes(search)||card.dataset.brand.toLowerCase().includes(search);
-card.style.display=matchBrand&&matchName?"block":"none";
-if(matchBrand&&matchName)count++;
+const cars = [
+["Maruti Suzuki","Alto K10","Hatchback","Petrol"],
+["Maruti Suzuki","Swift","Hatchback","Petrol"],
+["Maruti Suzuki","Baleno","Hatchback","Petrol"],
+["Maruti Suzuki","Wagon R","Hatchback","Petrol"],
+["Maruti Suzuki","Dzire","Sedan","Petrol"],
+["Maruti Suzuki","Brezza","SUV","Petrol"],
+["Maruti Suzuki","Fronx","SUV","Petrol"],
+["Maruti Suzuki","Grand Vitara","SUV","Hybrid"],
+["Maruti Suzuki","Ertiga","MUV","Petrol"],
+["Maruti Suzuki","XL6","MUV","Petrol"],
+["Maruti Suzuki","Jimny","SUV","Petrol"],
+["Maruti Suzuki","e Vitara","SUV","Electric"],
+
+["Hyundai","Exter","SUV","Petrol"],
+["Hyundai","Venue","SUV","Petrol"],
+["Hyundai","Creta","SUV","Petrol"],
+["Hyundai","Alcazar","SUV","Diesel"],
+["Hyundai","i20","Hatchback","Petrol"],
+["Hyundai","Verna","Sedan","Petrol"],
+["Hyundai","Aura","Sedan","Petrol"],
+
+["Tata","Tiago","Hatchback","Petrol"],
+["Tata","Tigor","Sedan","Petrol"],
+["Tata","Punch","SUV","Petrol"],
+["Tata","Nexon","SUV","Petrol"],
+["Tata","Harrier","SUV","Diesel"],
+["Tata","Safari","SUV","Diesel"],
+["Tata","Curvv","SUV","Petrol"],
+["Tata","Punch EV","SUV","Electric"],
+["Tata","Nexon EV","SUV","Electric"],
+
+["Mahindra","Bolero","SUV","Diesel"],
+["Mahindra","Thar","SUV","Petrol"],
+["Mahindra","Thar Roxx","SUV","Petrol"],
+["Mahindra","Scorpio","SUV","Diesel"],
+["Mahindra","Scorpio N","SUV","Diesel"],
+["Mahindra","XUV 3XO","SUV","Petrol"],
+["Mahindra","XUV700","SUV","Petrol"],
+["Mahindra","XEV 9e","SUV","Electric"],
+["Mahindra","BE 6","SUV","Electric"],
+
+["Kia","Sonet","SUV","Petrol"],
+["Kia","Seltos","SUV","Petrol"],
+["Kia","Carens","MUV","Petrol"],
+["Kia","EV6","SUV","Electric"],
+
+["Toyota","Glanza","Hatchback","Petrol"],
+["Toyota","Rumion","MUV","Petrol"],
+["Toyota","Hyryder","SUV","Hybrid"],
+["Toyota","Innova Crysta","MUV","Diesel"],
+["Toyota","Innova Hycross","MUV","Hybrid"],
+["Toyota","Fortuner","SUV","Diesel"],
+["Toyota","Camry","Sedan","Hybrid"],
+
+["Honda","Amaze","Sedan","Petrol"],
+["Honda","City","Sedan","Petrol"],
+["Honda","Elevate","SUV","Petrol"],
+
+["MG","Comet EV","Hatchback","Electric"],
+["MG","Windsor EV","SUV","Electric"],
+["MG","Astor","SUV","Petrol"],
+["MG","Hector","SUV","Petrol"],
+["MG","Gloster","SUV","Diesel"],
+
+["Skoda","Kylaq","SUV","Petrol"],
+["Skoda","Kushaq","SUV","Petrol"],
+["Skoda","Slavia","Sedan","Petrol"],
+["Skoda","Kodiaq","SUV","Petrol"],
+
+["Volkswagen","Taigun","SUV","Petrol"],
+["Volkswagen","Virtus","Sedan","Petrol"],
+["Volkswagen","Tiguan","SUV","Petrol"],
+
+["Renault","Kwid","Hatchback","Petrol"],
+["Renault","Triber","MUV","Petrol"],
+["Renault","Kiger","SUV","Petrol"],
+
+["Nissan","Magnite","SUV","Petrol"],
+["Nissan","X-Trail","SUV","Petrol"],
+
+["Jeep","Compass","SUV","Diesel"],
+["Jeep","Meridian","SUV","Diesel"],
+["Jeep","Wrangler","SUV","Petrol"],
+
+["BYD","Atto 3","SUV","Electric"],
+["BYD","Seal","Sedan","Electric"],
+["BYD","eMax 7","MUV","Electric"],
+
+["BMW","2 Series Gran Coupe","Luxury","Petrol"],
+["BMW","3 Series","Luxury","Petrol"],
+["BMW","5 Series","Luxury","Petrol"],
+["BMW","X1","Luxury","Petrol"],
+["BMW","X5","Luxury","Diesel"],
+
+["Mercedes-Benz","A-Class Limousine","Luxury","Petrol"],
+["Mercedes-Benz","C-Class","Luxury","Petrol"],
+["Mercedes-Benz","E-Class","Luxury","Petrol"],
+["Mercedes-Benz","GLA","Luxury","Petrol"],
+["Mercedes-Benz","GLE","Luxury","Diesel"],
+
+["Audi","A4","Luxury","Petrol"],
+["Audi","A6","Luxury","Petrol"],
+["Audi","Q3","Luxury","Petrol"],
+["Audi","Q5","Luxury","Petrol"],
+
+["Land Rover","Defender","Luxury","Petrol"],
+["Land Rover","Range Rover","Luxury","Petrol"],
+["Volvo","XC60","Luxury","Hybrid"],
+["Lexus","ES","Luxury","Hybrid"],
+["Porsche","911","Luxury","Petrol"]
+];
+
+const grid = document.getElementById("carGrid");
+const brandSelect = document.getElementById("brand");
+
+[...new Set(cars.map(c=>c[0]))].sort().forEach(b=>{
+let option=document.createElement("option");
+option.value=b;
+option.textContent=b;
+brandSelect.appendChild(option);
 });
-document.getElementById("empty").style.display=count?"none":"block";
+
+function render(list){
+grid.innerHTML="";
+document.getElementById("count").textContent=
+list.length+" cars displayed";
+
+document.getElementById("empty").style.display=
+list.length ? "none":"block";
+
+list.forEach(c=>{
+let brand=c[0], model=c[1], type=c[2], fuel=c[3];
+let file=(brand+"-"+model).toLowerCase()
+.replace(/[^a-z0-9]+/g,"-");
+
+grid.innerHTML+=`
+<div class="car">
+<div class="photo">
+<img src="images/cars/${file}.jpg"
+alt="${brand} ${model}"
+onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+<span style="display:none">Add ${brand} ${model} photo</span>
+</div>
+<div class="info">
+<div class="brand">${brand}</div>
+<h3>${model}</h3>
+<div class="price">Price details coming soon</div>
+<span class="label">${type}</span>
+<span class="label">${fuel}</span>
+<div class="details">
+<a href="https://www.google.com/search?q=${encodeURIComponent(brand+" "+model+" official India car")}" target="_blank">Explore Car ↗</a>
+<a href="#">Compare</a>
+</div>
+</div>
+</div>`;
+});
 }
+
+function filterCars(){
+let q=document.getElementById("search").value.toLowerCase();
+let b=brandSelect.value;
+let t=document.getElementById("type").value;
+let f=document.getElementById("fuel").value;
+
+let result=cars.filter(c=>
+(c[0]+" "+c[1]).toLowerCase().includes(q) &&
+(!b || c[0]===b) &&
+(!t || c[2]===t) &&
+(!f || c[3]===f)
+);
+render(result);
+}
+
+document.getElementById("search")
+.addEventListener("input",filterCars);
+
+render(cars);
 </script>
+
 </body>
 </html>
