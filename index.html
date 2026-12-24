@@ -1,95 +1,98 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DRIVEORA | Find Your Dream Car</title>
-<meta name="description" content="Explore new cars, used cars, compare prices and discover your dream car with DRIVEORA.">
+<title>DRIVEORA | Discover Your Next Drive</title>
+<meta name="description" content="Discover new cars, explore used cars, compare vehicles and find your perfect drive with DRIVEORA.">
 
-<style>.brand img{
-  width:65px;
-  height:55px;
-  object-fit:contain;
-  margin:0 auto 12px;
-  display:block;
-}
-</style>
+<style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#f5f6f8;color:#172033}
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f6f8;color:#172033}
 a{text-decoration:none;color:inherit}
-button{cursor:pointer;font:inherit}
-header{background:#101827;color:white;padding:17px 7%;display:flex;align-items:center;justify-content:space-between;gap:20px;position:sticky;top:0;z-index:10}
-.logo{font-size:27px;font-weight:900;letter-spacing:2px;color:#fff}
-.logo span{color:#e6b94c}
-nav{display:flex;gap:24px;align-items:center;font-size:14px}
-nav a:hover{color:#e6b94c}
-.login{border:1px solid #e6b94c;padding:9px 17px;border-radius:5px;color:#e6b94c}
-.hero{background:linear-gradient(100deg,rgba(9,17,31,.96),rgba(9,17,31,.45)),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85') center/cover;color:white;padding:75px 7% 85px;min-height:420px}
-.hero h1{font-size:42px;max-width:600px;line-height:1.2;margin-bottom:14px}
-.hero p{color:#d6d9df;margin-bottom:30px;font-size:16px}
-.searchbox{background:white;color:#172033;padding:20px;border-radius:10px;max-width:650px;box-shadow:0 10px 30px #0003}
-.tabs{display:flex;gap:20px;margin-bottom:17px}
-.tabs button{border:0;background:none;padding:8px 3px;font-weight:bold;color:#777}
-.tabs button.active{color:#101827;border-bottom:3px solid #d7a936}
+button,input{font:inherit}
+header{background:#101827;color:white;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;gap:20px;position:sticky;top:0;z-index:99}
+.logo{font-size:27px;font-weight:900;letter-spacing:2px;color:white}
+.logo span{color:#d9ad49}
+nav{display:flex;align-items:center;gap:23px;font-size:14px}
+nav a:hover{color:#d9ad49}
+.header-btn{border:1px solid #d9ad49;color:#d9ad49;padding:10px 17px;border-radius:5px}
+.hero{min-height:470px;padding:80px 7%;color:white;background:linear-gradient(90deg,#101827 5%,rgba(16,24,39,.85) 45%,rgba(16,24,39,.15)),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center}
+.hero-content{max-width:650px}
+.eyebrow{color:#d9ad49;font-size:13px;font-weight:bold;letter-spacing:3px;margin-bottom:16px}
+.hero h1{font-size:48px;line-height:1.15;margin-bottom:18px}
+.hero p{color:#d3d8e0;font-size:16px;margin-bottom:28px;line-height:1.7}
+.searchbox{background:white;padding:20px;border-radius:10px;color:#172033;max-width:650px}
+.tabs{display:flex;gap:25px;margin-bottom:18px}
+.tabs button{border:0;background:none;padding:8px 2px;color:#777;font-weight:bold}
+.tabs button.active{color:#101827;border-bottom:3px solid #d9ad49}
 .searchrow{display:flex;gap:10px}
-.searchrow input{flex:1;min-width:0;padding:14px;border:1px solid #ddd;border-radius:5px;font-size:14px}
-.primary{background:#d7a936;color:#111;border:0;padding:14px 22px;border-radius:5px;font-weight:bold}
-section{padding:48px 7%}
-.sectionhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:23px;gap:10px}
-.sectionhead h2{font-size:25px}
-.sectionhead a{color:#9b741d;font-weight:bold;font-size:14px}
+.searchrow input{flex:1;min-width:0;padding:14px;border:1px solid #ddd;border-radius:5px;outline:none}
+.gold-btn{background:#d9ad49;color:#101827;border:0;padding:14px 22px;border-radius:5px;font-weight:bold}
+section{padding:55px 7%}
+.white{background:white}
+.heading{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:27px}
+.heading h2{font-size:26px}
+.heading a{color:#9b741d;font-size:14px;font-weight:bold}
 .brands{display:grid;grid-template-columns:repeat(6,1fr);gap:15px}
-.brand{background:white;border:1px solid #e8e8e8;border-radius:9px;padding:22px 10px;text-align:center;font-weight:bold;transition:.2s}
-.brand:hover,.car:hover{transform:translateY(-4px);box-shadow:0 8px 22px #0001}
-.brandicon{font-size:28px;margin-bottom:10px}
+.brand{background:white;border:1px solid #e6e8ec;border-radius:10px;min-height:120px;padding:17px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;font-size:13px;font-weight:bold;transition:.2s}
+.brand:hover{border-color:#d9ad49;transform:translateY(-4px);box-shadow:0 7px 20px #0001}
+.brand img{width:62px;height:52px;object-fit:contain}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.car{background:white;border-radius:10px;overflow:hidden;border:1px solid #e8e8e8;transition:.2s}
-.car img{width:100%;height:185px;object-fit:cover;display:block}
-.carinfo{padding:16px}
-.carinfo h3{font-size:18px;margin-bottom:8px}
-.price{font-size:17px;font-weight:bold;margin-bottom:7px}
-.muted{font-size:13px;color:#777}
-.tag{display:inline-block;background:#f4eddb;color:#87631a;padding:5px 9px;border-radius:4px;font-size:11px;margin-bottom:9px}
-.budgetgrid,.bodygrid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.tile{background:white;border:1px solid #e6e6e6;border-radius:9px;padding:24px;text-align:center;font-weight:bold}
-.tile small{display:block;color:#777;font-weight:normal;margin-top:8px}
-.tile:hover{border-color:#d7a936}
-.darksection{background:#101827;color:white}
-.darksection .muted{color:#c4c8d0}
-.banner{background:linear-gradient(100deg,#17243a,#293d5b);color:white;border-radius:12px;padding:35px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.banner h2{font-size:26px;margin-bottom:10px}
-.banner p{color:#d1d8e2}
-.banner a{background:#d7a936;padding:13px 20px;border-radius:5px;color:#111;font-weight:bold;white-space:nowrap}
-.newsgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.news{background:white;border-radius:9px;padding:22px;border:1px solid #e8e8e8}
-.news h3{margin:10px 0;font-size:17px}
-footer{background:#0b1220;color:white;padding:45px 7% 20px}
-.footergrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;margin-bottom:30px}
+.car{background:white;border:1px solid #e8e8e8;border-radius:10px;overflow:hidden;transition:.2s}
+.car:hover{transform:translateY(-4px);box-shadow:0 8px 25px #0001}
+.car img{width:100%;height:190px;object-fit:cover;display:block}
+.car-info{padding:17px}
+.car-info h3{font-size:18px;margin:7px 0}
+.car-info p{font-size:13px;color:#777;line-height:1.6}
+.price{font-size:17px;font-weight:bold;margin:10px 0}
+.tag{display:inline-block;background:#f5eedc;color:#8b681f;font-size:11px;padding:6px 9px;border-radius:4px;font-weight:bold}
+.budget,.body-types{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.tile{background:white;border:1px solid #e7e7e7;border-radius:9px;padding:25px 12px;text-align:center;font-weight:bold;transition:.2s}
+.tile:hover{border-color:#d9ad49;transform:translateY(-3px)}
+.tile small{display:block;font-size:12px;color:#888;font-weight:normal;margin-top:8px}
+.dark{background:#101827;color:white}
+.dark .heading a{color:#d9ad49}
+.dark .car{color:#172033}
+.banner{background:linear-gradient(110deg,#17243a,#344866);border-radius:12px;color:white;padding:38px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.banner h2{font-size:27px;margin-bottom:12px}
+.banner p{color:#d2d9e3;line-height:1.6}
+.banner a{background:#d9ad49;color:#101827;padding:14px 20px;border-radius:5px;font-weight:bold;white-space:nowrap}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.news{background:white;border:1px solid #e8e8e8;border-radius:10px;padding:24px}
+.news h3{margin:13px 0;font-size:18px}
+.news p{color:#777;font-size:13px;line-height:1.7}
+footer{background:#0b1220;color:white;padding:48px 7% 20px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;margin-bottom:35px}
 footer h3{margin-bottom:15px}
-footer p,footer a{font-size:13px;color:#c2c8d2;line-height:2;display:block}
-.copyright{border-top:1px solid #293142;padding-top:18px;text-align:center;color:#9da5b4;font-size:12px}
-@media(max-width:800px){
+footer p,footer a{display:block;color:#b9c2cf;font-size:13px;line-height:2.1}
+.copyright{border-top:1px solid #293142;padding-top:20px;text-align:center;color:#98a2b1;font-size:12px}
+@media(max-width:850px){
  header{padding:15px 5%;flex-wrap:wrap}
- nav{order:3;width:100%;overflow-x:auto;gap:18px;padding-top:8px}
- .hero{padding:55px 5%}
- .hero h1{font-size:32px}
- section{padding:38px 5%}
+ nav{order:3;width:100%;overflow-x:auto;gap:19px;padding:9px 0 2px}
+ section{padding:42px 5%}
+ .hero{padding:65px 5%}
  .brands{grid-template-columns:repeat(3,1fr)}
  .cards{grid-template-columns:repeat(2,1fr)}
- .budgetgrid,.bodygrid{grid-template-columns:repeat(2,1fr)}
- .newsgrid{grid-template-columns:1fr 1fr}
 }
-@media(max-width:520px){
- .cards{grid-template-columns:1fr}
- .newsgrid{grid-template-columns:1fr}
+@media(max-width:550px){
+ .hero{min-height:430px}
+ .hero h1{font-size:34px}
+ .hero p{font-size:14px}
  .searchrow{flex-direction:column}
  .searchrow button{width:100%}
- .hero h1{font-size:29px}
- .sectionhead h2{font-size:21px}
- .banner{align-items:flex-start;flex-direction:column}
- .footergrid{grid-template-columns:1fr 1fr}
- .footergrid>div:first-child{grid-column:1/-1}
+ .brands{grid-template-columns:repeat(3,1fr);gap:9px}
+ .brand{min-height:105px;font-size:11px}
+ .brand img{width:48px;height:44px}
+ .cards{grid-template-columns:1fr}
+ .budget,.body-types{grid-template-columns:repeat(2,1fr)}
+ .heading h2{font-size:21px}
+ .news-grid{grid-template-columns:1fr}
+ .banner{padding:25px;flex-direction:column;align-items:flex-start}
+ .footer-grid{grid-template-columns:1fr 1fr}
+ .footer-grid>div:first-child{grid-column:1/-1}
 }
 </style>
 </head>
@@ -97,88 +100,169 @@ footer p,footer a{font-size:13px;color:#c2c8d2;line-height:2;display:block}
 <body>
 
 <header>
- <a href="index.html" class="logo">DRIVE<span>ORA</span></a>
- <nav>
-  <a href="index.html">Home</a>
-  <a href="new-cars.html">New Cars</a>
-  <a href="#used">Used Cars</a>
-  <a href="#compare">Compare</a>
-  <a href="#news">News & Reviews</a>
- </nav>
- <a href="#contact" class="login">Contact</a>
+<a href="index.html" class="logo">DRIVE<span>ORA</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="new-cars.html">New Cars</a>
+<a href="#used">Used Cars</a>
+<a href="#sell">Sell Car</a>
+<a href="#compare">Compare</a>
+<a href="#news">News</a>
+</nav>
+<a class="header-btn" href="#contact">Contact</a>
 </header>
 
 <div class="hero">
- <h1>Find Your Perfect Drive.</h1>
- <p>Explore cars. Compare prices. Discover your next journey.</p>
-
- <div class="searchbox">
-  <div class="tabs">
-   <button class="active" id="newTab" onclick="setMode('new')">New Cars</button>
-   <button id="usedTab" onclick="setMode('used')">Used Cars</button>
-  </div>
-  <div class="searchrow">
-   <input id="carSearch" type="text" placeholder="Search car name or brand...">
-   <button class="primary" onclick="searchCars()">Search Cars</button>
-  </div>
- </div>
+<div class="hero-content">
+<div class="eyebrow">WELCOME TO DRIVEORA</div>
+<h1>Find Your Perfect Drive.</h1>
+<p>Explore cars. Discover possibilities. Make every journey memorable.</p>
+<div class="searchbox">
+<div class="tabs">
+<button id="newTab" class="active" onclick="setMode('new')">New Cars</button>
+<button id="usedTab" onclick="setMode('used')">Used Cars</button>
+</div>
+<div class="searchrow">
+<input id="searchInput" placeholder="Search car name or brand...">
+<button class="gold-btn" onclick="searchCars()">Search Cars</button>
+</div>
+</div>
+</div>
 </div>
 
 <section>
- <div class="sectionhead">
-  <h2>Search By Brand</h2>
-  <a href="new-cars.html">View All →</a>
- 
+<div class="heading">
+<h2>Popular Car Brands</h2>
+<a href="new-cars.html">View All →</a>
+</div>
 <div class="brands">
-  <a class="brand" href="new-cars.html">
-    <img src="https://www.google.com/s2/favicons?domain=marutisuzuki.com&sz=128" alt="Maruti Suzuki">
-    Maruti Suzuki
-  </a>
-  <a class="brand" href="new-cars.html">
-    <img src="https://www.google.com/s2/favicons?domain=hyundai.com&sz=128" alt="Hyundai">
-    Hyundai
-  </a>
-  <a class="brand" href="new-cars.html">
-    <img src="https://www.google.com/s2/favicons?domain=tatamotors.com&sz=128" alt="Tata">
-    Tata
-  </a>
-  <a class="brand" href="new-cars.html">
-    <img src="https://www.google.com/s2/favicons?domain=mahindra.com&sz=128" alt="Mahindra">
-    Mahindra
-  </a>
-  <a class="brand" href="new-cars.html">
-    <img src="https://www.google.com/s2/favicons?domain=kia.com&sz=128" alt="Kia">
-    Kia
-  </a>
-  <a class="brand" href="new-cars.html">
-    <img src="https://www.google.com/s2/favicons?domain=toyota.com&sz=128" alt="Toyota">
-    Toyota
-  </a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=marutisuzuki.com&sz=128" alt="Maruti Suzuki"><span>Maruti Suzuki</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=toyota.com&sz=128" alt="Toyota"><span>Toyota</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=hyundai.com&sz=128" alt="Hyundai"><span>Hyundai</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=tatamotors.com&sz=128" alt="Tata"><span>Tata Motors</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=mahindra.com&sz=128" alt="Mahindra"><span>Mahindra</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=kia.com&sz=128" alt="Kia"><span>Kia</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=hondacarindia.com&sz=128" alt="Honda"><span>Honda</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=mgmotor.co.in&sz=128" alt="MG"><span>MG Motor</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=renault.co.in&sz=128" alt="Renault"><span>Renault</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=skoda-auto.co.in&sz=128" alt="Skoda"><span>Skoda</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=volkswagen.co.in&sz=128" alt="Volkswagen"><span>Volkswagen</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=nissan.in&sz=128" alt="Nissan"><span>Nissan</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=jeep-india.com&sz=128" alt="Jeep"><span>Jeep</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=bmw.in&sz=128" alt="BMW"><span>BMW</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=mercedes-benz.co.in&sz=128" alt="Mercedes-Benz"><span>Mercedes-Benz</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=audi.in&sz=128" alt="Audi"><span>Audi</span></a>
+<a class="brand" href="new-cars.html"><img src="https://www.google.com/s2/favicons?domain=bydautoindia.com&sz=128" alt="BYD"><span>BYD</span></a>
 </div>
 </section>
 
-</section>
-
-<section style="background:#fff">
- <div class="sectionhead">
-  <h2>Popular Cars</h2>
-  <a href="new-cars.html">View All Cars →</a>
- </div>
- <div class="cards">
-  <a class="car" href="new-cars.html">
-   <img src="https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9?auto=format&fit=crop&w=800&q=80" alt="SUV car">
-   <div class="carinfo"><span class="tag">POPULAR SUV</span><h3>Maruti Suzuki Brezza</h3><div class="price">View Price →</div><p class="muted">Explore specifications and variants</p></div>
-  </a>
-  <a class="car" href="new-cars.html">
-   <img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=800&q=80" alt="Hyundai style car">
-   <div class="carinfo"><span class="tag">POPULAR SUV</span><h3>Hyundai Creta</h3><div class="price">View Price →</div><p class="muted">Explore specifications and variants</p></div>
-  </a>
-  <a class="car" href="new-cars.html">
-   <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80" alt="Tata style car">
-   <div class="carinfo"><span class="tag">POPULAR SUV</span><h3>Tata Nexon</h3><div class="price">View Price →</div><p class="muted">Explore specifications and variants</p></div>
-  </a>
- </div>
+<section class="white">
+<div class="heading">
+<h2>Popular Cars in India</h2>
+<a href="new-cars.html">Explore All Cars →</a>
+</div>
+<div class="cards">
+<a class="car" href="new-cars.html">
+<img src="https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9?auto=format&fit=crop&w=850&q=80" alt="SUV car">
+<div class="car-info"><span class="tag">POPULAR SUV</span><h3>Maruti Suzuki Brezza</h3><div class="price">Explore Price →</div><p>Explore variants and specifications.</p></div>
+</a>
+<a class="car" href="new-cars.html">
+<img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=850&q=80" alt="SUV car">
+<div class="car-info"><span class="tag">POPULAR SUV</span><h3>Hyundai Creta</h3><div class="price">Explore Price →</div><p>Explore variants and specifications.</p></div>
+</a>
+<a class="car" href="new-cars.html">
+<img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=850&q=80" alt="SUV car">
+<div class="car-info"><span class="tag">POPULAR SUV</span><h3>Tata Nexon</h3><div class="price">Explore Price →</div><p>Explore variants and specifications.</p></div>
+</a>
+</div>
 </section>
 
 <section>
- <div class="sectionhead"><h2>Cars By Budget</h2></di
+<div class="heading"><h2>Find Cars By Budget</h2></div>
+<div class="budget">
+<a class="tile" href="new-cars.html">Under ₹5 Lakh<small>Budget Cars</small></a>
+<a class="tile" href="new-cars.html">₹5 – 10 Lakh<small>Popular Range</small></a>
+<a class="tile" href="new-cars.html">₹10 – 15 Lakh<small>Premium Choices</small></a>
+<a class="tile" href="new-cars.html">Above ₹15 Lakh<small>Luxury & Premium</small></a>
+</div>
+</section>
+
+<section class="white">
+<div class="heading"><h2>Explore By Body Type</h2></div>
+<div class="body-types">
+<a class="tile" href="new-cars.html">🚙<small>SUV</small></a>
+<a class="tile" href="new-cars.html">🚘<small>Sedan</small></a>
+<a class="tile" href="new-cars.html">🚗<small>Hatchback</small></a>
+<a class="tile" href="new-cars.html">🚐<small>MUV / 7-Seater</small></a>
+</div>
+</section>
+
+<section class="dark">
+<div class="heading"><h2>Upcoming & Latest Cars</h2><a href="new-cars.html">Explore →</a></div>
+<div class="cards">
+<div class="car"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=850&q=80" alt="Car launch"><div class="car-info"><span class="tag">UPCOMING</span><h3>Upcoming Cars</h3><p>Discover models expected to launch in India.</p></div></div>
+<div class="car"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=850&q=80" alt="New car"><div class="car-info"><span class="tag">NEW LAUNCH</span><h3>Latest Launches</h3><p>Explore newly launched models.</p></div></div>
+<div class="car"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=850&q=80" alt="Premium car"><div class="car-info"><span class="tag">FEATURED</span><h3>Featured Cars</h3><p>Discover popular cars and their features.</p></div></div>
+</div>
+</section>
+
+<section id="used">
+<div class="banner">
+<div><h2>Explore Pre-Owned Cars</h2><p>Looking for a used car? Your next journey starts here.</p></div>
+<a href="#contact">Explore Used Cars</a>
+</div>
+</section>
+
+<section id="sell" class="white">
+<div class="banner">
+<div><h2>Want to Sell Your Car?</h2><p>Connect with buyers and showcase your car on DRIVEORA.</p></div>
+<a href="#contact">Sell Your Car</a>
+</div>
+</section>
+
+<section id="compare">
+<div class="banner">
+<div><h2>Compare Cars. Choose Smart.</h2><p>Compare specifications, features and prices before buying.</p></div>
+<a href="new-cars.html">Compare Cars</a>
+</div>
+</section>
+
+<section class="white" id="news">
+<div class="heading"><h2>Car News & Reviews</h2></div>
+<div class="news-grid">
+<div class="news"><span class="tag">CAR NEWS</span><h3>Latest Automobile News</h3><p>Keep up with the latest developments in the Indian car market.</p></div>
+<div class="news"><span class="tag">REVIEWS</span><h3>Car Reviews</h3><p>Learn about features, comfort and specifications.</p></div>
+<div class="news"><span class="tag">UPDATES</span><h3>Industry Updates</h3><p>Discover new launches and automobile updates.</p></div>
+</div>
+</section>
+
+<footer id="contact">
+<div class="footer-grid">
+<div><div class="logo">DRIVE<span>ORA</span></div><p>Your journey to the perfect car starts here.</p></div>
+<div><h3>Explore</h3><a href="new-cars.html">New Cars</a><a href="#used">Used Cars</a><a href="#compare">Compare Cars</a><a href="#sell">Sell Your Car</a></div>
+<div><h3>Company</h3><a href="#contact">About Us</a><a href="#contact">Contact Us</a><a href="#contact">Privacy Policy</a></div>
+</div>
+<div class="copyright">© 2027 DRIVEORA. All Rights Reserved.</div>
+</footer>
+
+<script>
+let mode="new";
+function setMode(value){
+mode=value;
+document.getElementById("newTab").classList.toggle("active",value==="new");
+document.getElementById("usedTab").classList.toggle("active",value==="used");
+document.getElementById("searchInput").placeholder=value==="new"?"Search new car name or brand...":"Search used car name or brand...";
+}
+function searchCars(){
+let q=document.getElementById("searchInput").value.trim();
+if(mode==="new"){
+window.location.href="new-cars.html"+(q?"?search="+encodeURIComponent(q):"");
+}else{
+document.getElementById("used").scrollIntoView({behavior:"smooth"});
+alert("Used car listings will be added soon.");
+}
+}
+</script>
+
+</body>
+</html>
