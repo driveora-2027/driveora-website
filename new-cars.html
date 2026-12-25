@@ -225,7 +225,11 @@ function slug(text){
 }
 
 function carCard(car){
- const imagePath="images/cars/"+slug(car.brand+" "+car.model)+".jpg";
+const imagePath =
+"https://carapi.trustcar.info/getImage?make=" +
+encodeURIComponent(car.brand) +
+"&model=" +
+encodeURIComponent(car.model);
  const safeName=(car.brand+" "+car.model).replace(/"/g,"&quot;");
  return `
  <article class="card">
